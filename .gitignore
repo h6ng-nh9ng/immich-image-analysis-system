@@ -1,0 +1,96 @@
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+appsettings.Local.json
+appsettings.Development.local.json
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python virtual environments
+D:/ImmichProject/venvs/
+
+# OCR models and cache
+models/
+model_cache/
+.paddleocr/
+.cache/
+
+# =========================
+# Java / Maven / Gradle
+# =========================
+target/
+*.class
+*.jar
+*.war
+.gradle/
+build/
+
+# =========================
+# C# / .NET
+# =========================
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# =========================
+# IDE
+# =========================
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Local datasets / images
+# =========================
+uploads/
+data/
+datasets/
+images/
+photos/
+reports/generated/
+*.log
+tmp/
+temp/
+
+# =========================
+# Docker local files
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Git
+# =========================
+*.bak
+*.tmp
